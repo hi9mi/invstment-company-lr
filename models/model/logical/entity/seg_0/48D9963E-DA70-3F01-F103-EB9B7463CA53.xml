@@ -1,0 +1,86 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="48D9963E-DA70-3F01-F103-EB9B7463CA53" name="SecurityQuote">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 19:11:42 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Id" id="7BBF7C64-D0E0-E30D-CF95-6165C015CBDF">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 19:12:02 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="QuoteDate" id="856ADA21-3145-9D85-3D62-EB979AA75C99">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 19:12:12 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Price" id="224E9CD8-B0EA-D4DE-CF3C-4339DC7C2D9D">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 19:12:30 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<dataTypeScale>4</dataTypeScale>
+<ownDataTypeParameters>,15,4</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Id1" id="C4CF6FF9-F573-D97F-450A-4BDA8C1440A6">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 19:13:32 UTC</createdTime>
+<generatorID>445241BD-04E8-74C9-8FE3-EC59B080C311</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>1F597109-B26C-2DB9-7A66-452F4941744C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="00A9038B-7827-A3F7-EE32-6F54F562CB23" name="SecurityQuote PK">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 19:12:10 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>7BBF7C64-D0E0-E30D-CF95-6165C015CBDF</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,58 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="6FF6D954-28C0-3C79-536F-DD8845E22678" name="OwnershipType">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 18:33:31 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Id" id="0D8B955C-1D39-5C8A-44A1-46FB3453CACC">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 18:33:59 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Name" id="B58B7C93-8A5F-4684-3171-5435CB9650E9">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 18:35:59 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="0D648847-EC47-2ABA-C1BB-8B440C984BC7" name="OwnershipType PK">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 18:34:22 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>0D8B955C-1D39-5C8A-44A1-46FB3453CACC</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
