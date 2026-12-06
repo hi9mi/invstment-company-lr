@@ -14,6 +14,9 @@
 <maxVolumes>9999999</maxVolumes>
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
+<generateDiscrimColumn>true</generateDiscrimColumn>
+<discriminatorColumnName>InvestmentType</discriminatorColumnName>
+<completeSubtypes>true</completeSubtypes>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
 <Attribute name="Id" id="394ADDDE-623E-4029-DCCC-508D5C2A327B">
 <createdBy>hi9mi</createdBy>
@@ -88,7 +91,6 @@
 <engineerTo>
 <item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
 </engineerTo>
-<nullsAllowed>true</nullsAllowed>
 <referedAttribute>64EBEEF4-9B57-3FFC-1660-C1F9D66FF120</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
@@ -101,8 +103,9 @@
 <createdBy>hi9mi</createdBy>
 <createdTime>2026-12-02 19:16:02 UTC</createdTime>
 <ownerDesignName>model</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>

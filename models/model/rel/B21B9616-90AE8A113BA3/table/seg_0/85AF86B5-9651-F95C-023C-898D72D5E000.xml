@@ -1,0 +1,60 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="85AF86B5-9651-F95C-023C-898D72D5E000" name="SecurityType">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>583CAA1D-407B-E69A-B369-3CE91EA5B0D8</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Id" id="F6AF2464-EA9C-17C9-68E7-A7E553C0CE1A">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>89598F6B-6311-2897-0519-434DAD1EDF95</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Name" id="E28FF377-4BC2-8930-D578-12DED18BECCE">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>1944F9FC-3367-CF84-FB50-97FBE450DBBC</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F69D270A-4371-266B-459B-B242BE4ED2D5" name="SecurityType_PK">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>08722314-E9D1-939A-A624-05A303D7D16E</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F6AF2464-EA9C-17C9-68E7-A7E553C0CE1A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7B8B0D08-C559-91E5-7348-342557368FD4" name="SecurityType_Name_UN">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>8EB0F621-1B9E-A13C-04A7-AC4EF5F1F1C4</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E28FF377-4BC2-8930-D578-12DED18BECCE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

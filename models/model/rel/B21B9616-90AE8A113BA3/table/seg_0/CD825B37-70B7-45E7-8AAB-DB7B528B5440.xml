@@ -1,0 +1,126 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="CD825B37-70B7-45E7-8AAB-DB7B528B5440" name="Security">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>C50F8311-D01E-AF11-F502-81BE98A3560F</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Id" id="6F5A393A-EF30-75DB-E5A6-423CE8F37C0E">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>1F597109-B26C-2DB9-7A66-452F4941744C</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Name" id="6EBB9862-9210-A0C9-33E0-963DBDF961DA">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>2B737DC3-AAD9-B6E3-CBC5-83A41AD70A60</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Rating" id="6A28685E-F05F-F0BD-00A4-9043CE2DCD93">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>6DB0B78B-6D61-2788-79A2-261F2B6840D3</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="AnnualYield" id="8502AD72-60B1-4AC8-28C9-30EDA9E784A3">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>27C99907-3DAC-897E-928B-E7F06D429536</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,7,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MinTransactionAmount" id="A7325163-7195-5095-426E-9A9798CDDFBA">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>575C5AD7-D484-7643-E0C3-455EEBC54317</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,15,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Description" id="E8CBCF84-DB51-6965-9A32-904EB79E5D12">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>2DE22A3E-49A9-FBAA-0C7B-8E401A3C1656</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>1000</dataTypeSize>
+<ownDataTypeParameters>1000,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SecurityType_Id" id="F96EA324-43AF-15EE-222E-B4DDE934A0C9">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>AC2FDEF4-2BE4-1B0D-B09C-AB2E7D3C31BC</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0B85DD84-33FA-419B-6456-D5666AB55F06" referredColumn="F6AF2464-EA9C-17C9-68E7-A7E553C0CE1A"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D1E90B77-3A15-3CBA-F10A-9820C9CCDB64" name="Security_PK">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>CD63E286-3C55-0F86-12CF-07EF7456712D</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6F5A393A-EF30-75DB-E5A6-423CE8F37C0E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="20132439-537F-13B8-A4AA-8F4BB07237FE" name="Security_SecurityType_FK">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>1E95575E-9902-0972-6D8E-52934476980A</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F96EA324-43AF-15EE-222E-B4DDE934A0C9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

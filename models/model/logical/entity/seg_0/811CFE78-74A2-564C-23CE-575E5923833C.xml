@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="811CFE78-74A2-564C-23CE-575E5923833C" name="Bank">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 19:31:33 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Id" id="BD01486D-3C7B-BF14-A5C0-18D1071A1349">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 19:31:38 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Name" id="0A94753F-A1BE-6E10-7AF2-EA79D46D1C51">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 19:31:48 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Address" id="6EA0259B-0CD5-28FA-9B45-7FC8688B72F1">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 19:31:59 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Phone" id="03A4DB10-D341-C4C9-F35F-DB7C6946B3BC">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 19:32:14 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="95D6AE71-AE6C-14CC-BE6B-5319F6939D02" name="Bank PK">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 19:31:47 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>BD01486D-3C7B-BF14-A5C0-18D1071A1349</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

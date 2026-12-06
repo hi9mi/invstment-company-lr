@@ -74,7 +74,6 @@
 <engineerTo>
 <item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
 </engineerTo>
-<nullsAllowed>true</nullsAllowed>
 <referedAttribute>0D8B955C-1D39-5C8A-44A1-46FB3453CACC</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
@@ -87,8 +86,9 @@
 <createdBy>hi9mi</createdBy>
 <createdTime>2026-12-02 18:41:09 UTC</createdTime>
 <ownerDesignName>model</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>

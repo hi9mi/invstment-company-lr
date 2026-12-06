@@ -1,0 +1,101 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E20E0DF5-C305-8141-47E0-3C04C93A9538" name="DepositInvestment">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>C895D50F-4F3B-03BA-3510-F2A2B33FC650</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Id" id="06AC2164-A307-45D9-2E80-3811D47BF099">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>394ADDDE-623E-4029-DCCC-508D5C2A327B</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A05DD1E0-8E35-487B-B429-47991E1920DE" referredColumn="34B9F42D-C8EB-B94D-F992-C2792B172204"/>
+</associations>
+</Column>
+<Column name="InterestRate" id="38968EED-1B32-0BDD-6A9F-BF461CE8C3DD">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>EE4BB7D9-75BE-9130-31E9-4F1A116ED5FD</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,5,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MaturityDate" id="15775F4D-128F-AB23-63DF-8C7BBCC75693">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>999A9E74-A39C-6709-FBD6-861E8D6D9FE2</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Bank_Id" id="9D5E60D5-109F-38B3-1E0C-13A90C6B76CF">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>3F67AA6F-1FA2-3AF9-DC43-E25EAFE8DE5F</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="77E5D309-FEDB-9F0F-F335-F54441B692A6" referredColumn="55EFFE3C-ED52-013F-14FB-EAC8EA9A60EF"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="79137E60-E6D1-267F-6309-68EF5DE1D1E5" name="DepositInvestment_PK">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>A3D454E6-4446-9147-CD1C-4C1F6046D311</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="06AC2164-A307-45D9-2E80-3811D47BF099"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7ACD2426-5EEE-39BF-7C81-9F0485929159" name="DepositInvestment_Investment_FK">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>EB9E2D36-3019-7187-6D71-464D1EF7F105</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="06AC2164-A307-45D9-2E80-3811D47BF099"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4C3FF2E7-215B-C428-BCEA-3FDE67163CAE" name="DepositInvestment_Bank_FK">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>55DF7C5E-E6EB-7F55-D5B1-E72C9C6E04FF</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9D5E60D5-109F-38B3-1E0C-13A90C6B76CF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

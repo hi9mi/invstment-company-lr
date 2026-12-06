@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name=" Security_SecurityInvestment" directorySegmentName="seg_0" id="21299698-4BB1-07AE-3383-8C7EDE3825A8">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 19:26:41 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+</engineerTo>
+<sourcePk>CD63E286-3C55-0F86-12CF-07EF7456712D</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>C50F8311-D01E-AF11-F502-81BE98A3560F</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>1323B3C7-89D0-EF5C-634C-E163859D304D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

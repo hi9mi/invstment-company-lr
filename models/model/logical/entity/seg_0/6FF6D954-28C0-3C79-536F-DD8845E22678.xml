@@ -46,12 +46,26 @@
 <createdBy>hi9mi</createdBy>
 <createdTime>2026-12-02 18:34:22 UTC</createdTime>
 <ownerDesignName>model</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
 <attributeRef>0D8B955C-1D39-5C8A-44A1-46FB3453CACC</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="5C03E59C-AF82-46EF-EFC6-A087E03C65A8" name="UQ_OwnershipType_name">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 19:40:49 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="false"/>
+</engineerTo>
+<newElementsIDs>B58B7C93-8A5F-4684-3171-5435CB9650E9</newElementsIDs>
+<usedAttributes>
+<attributeRef>B58B7C93-8A5F-4684-3171-5435CB9650E9</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

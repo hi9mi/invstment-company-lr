@@ -1,0 +1,115 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D95C390F-F74A-F985-15B2-856B18140941" name="SecurityInvestment">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>1323B3C7-89D0-EF5C-634C-E163859D304D</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Id" id="AD267051-C4EE-D4C5-56F4-439E115F0C3D">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>394ADDDE-623E-4029-DCCC-508D5C2A327B</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B0420171-2C99-EA9E-DF2B-C421AE84A207" referredColumn="34B9F42D-C8EB-B94D-F992-C2792B172204"/>
+</associations>
+</Column>
+<Column name="Quantity" id="4A11A687-8F31-9BE6-BF4A-1EC20EB2DA1D">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>217ED278-57F0-B904-4098-3D5183301A91</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PurchasePrice" id="82CE7F5D-73AA-A8DF-8CD6-D76F97BB8B66">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>D94C7ACF-7EB9-F9FA-8243-AAB190B4D6A2</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<dataTypeScale>4</dataTypeScale>
+<ownDataTypeParameters>,15,4</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SalePrice" id="B7299849-2D1C-0373-B2CC-BDF9042D26BA">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>3D6DD6EC-A97B-39E2-63CB-24ABA5364D98</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<dataTypeScale>4</dataTypeScale>
+<ownDataTypeParameters>,15,4</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Security_Id" id="714C0A77-6A4A-B5D9-E0C5-B521B54844AC">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>84115FF2-3F52-3EFF-ED25-994A3E5B12CC</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="508CC325-94AD-0281-1102-9A878752C537" referredColumn="6F5A393A-EF30-75DB-E5A6-423CE8F37C0E"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="CABE86AA-936D-707F-1D1E-AD9F025CE7C5" name="SecurityInvestment_PK">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>A3D454E6-4446-9147-CD1C-4C1F6046D311</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AD267051-C4EE-D4C5-56F4-439E115F0C3D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AF8CDC8B-4948-B620-4767-90896A7A34A0" name="SecurityInvestment_Investment_FK">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>F4505277-69AF-1AAB-CA6C-2C180D8F7801</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AD267051-C4EE-D4C5-56F4-439E115F0C3D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B13DC162-DDE1-F288-F420-7484437027B6" name="SecurityInvestment_Security_FK">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-03 15:44:00 UTC</createdTime>
+<generatorID>21299698-4BB1-07AE-3383-8C7EDE3825A8</generatorID>
+<ownerDesignName>model</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="714C0A77-6A4A-B5D9-E0C5-B521B54844AC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

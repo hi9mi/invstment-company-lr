@@ -61,7 +61,6 @@
 <engineerTo>
 <item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
 </engineerTo>
-<nullsAllowed>true</nullsAllowed>
 <referedAttribute>1F597109-B26C-2DB9-7A66-452F4941744C</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
@@ -74,12 +73,27 @@
 <createdBy>hi9mi</createdBy>
 <createdTime>2026-12-02 19:12:10 UTC</createdTime>
 <ownerDesignName>model</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
 <attributeRef>7BBF7C64-D0E0-E30D-CF95-6165C015CBDF</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="4B3DC228-B97A-497B-46A6-04DEB2C24E6A" name="UQ_SecurityQuote_Security_Date">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 19:45:55 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="false"/>
+</engineerTo>
+<newElementsIDs>445241BD-04E8-74C9-8FE3-EC59B080C311,856ADA21-3145-9D85-3D62-EB979AA75C99</newElementsIDs>
+<usedAttributes>
+<attributeRef>C4CF6FF9-F573-D97F-450A-4BDA8C1440A6</attributeRef>
+<attributeRef>856ADA21-3145-9D85-3D62-EB979AA75C99</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

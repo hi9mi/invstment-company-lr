@@ -46,12 +46,26 @@
 <createdBy>hi9mi</createdBy>
 <createdTime>2026-12-02 19:00:16 UTC</createdTime>
 <ownerDesignName>model</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="true"/>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
 <attributeRef>89598F6B-6311-2897-0519-434DAD1EDF95</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="8EB0F621-1B9E-A13C-04A7-AC4EF5F1F1C4" name="UQ_SecurityType_Name">
+<createdBy>hi9mi</createdBy>
+<createdTime>2026-12-02 19:43:10 UTC</createdTime>
+<ownerDesignName>model</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="B21B9616-8007-BB58-7132-90AE8A113BA3" value="false"/>
+</engineerTo>
+<newElementsIDs>1944F9FC-3367-CF84-FB50-97FBE450DBBC</newElementsIDs>
+<usedAttributes>
+<attributeRef>1944F9FC-3367-CF84-FB50-97FBE450DBBC</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>
